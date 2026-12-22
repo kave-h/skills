@@ -36,7 +36,7 @@ General workflow tools — see [skills/productivity/README.md](./skills/producti
 
 - **[grill-me](./skills/productivity/grill-me/SKILL.md)** — Get relentlessly interviewed about a plan or design until every branch is resolved.
 - **[grilling](./skills/productivity/grilling/SKILL.md)** — The reusable interview loop behind `grill-me`.
-- **[handoff](./skills/productivity/handoff/SKILL.md)** — Compact the current conversation into a handoff document for another agent/session.
+- **[handoff](./skills/productivity/handoff/SKILL.md)** — Save the state of the current work in a handoff, so a new session can continue it.
 - **[writing-great-skills](./skills/productivity/writing-great-skills/SKILL.md)** — Reference for writing and editing skills well.
 
 ## Why fork instead of using upstream directly
